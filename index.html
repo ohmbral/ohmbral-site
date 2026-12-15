@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OHMBRAL · THERMYONIK, an analogue-style mono synthesizer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="OHMBRAL makes virtual synthesizers inspired by the past, shaped by the present and made for the sounds of tomorrow. THERMYONIK: a warm, three-oscillator mono synth. Pay what you want.">
+<meta property="og:title" content="OHMBRAL · THERMYONIK">
+<meta property="og:description" content="A warm, three-oscillator mono synthesizer for Windows and Mac. Pay what you want.">
+<meta property="og:image" content="https://ohmbral.net/assets/thermyonik-panel.jpg">
+<meta property="og:url" content="https://ohmbral.net/">
+<link rel="icon" href="assets/ohmbral-mark.svg" type="image/svg+xml">
+</head>
+<body>
+<style>
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(assets/fonts/Inter-400.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(assets/fonts/Inter-500.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(assets/fonts/Inter-600.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(assets/fonts/Manrope-500.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url(assets/fonts/Manrope-600.woff2) format("woff2")}
+body{margin:0;background:#F2EFE8}
+a{color:#1F1D1A;text-decoration:none}a:hover{color:#A8502B}
+.lab{font-family:Manrope,Inter,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#6B655D;font-weight:500}
+.btn{font-family:Manrope,Inter,sans-serif;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:999px;font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.dot{width:10px;height:10px;border-radius:50%;background:#B5532E;display:inline-block}
+.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:12px;font-size:16px;line-height:1.55;color:#3A3632}
+.steps b{color:#1F1D1A;font-weight:600}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background:#E6E0D6;padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+</style>
+<div style="font-family: Inter, sans-serif; color: #1F1D1A; background: #F2EFE8; min-height: 100vh">
+
+<header style="max-width: 1280px; margin: 0 auto; padding: 28px 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; border-bottom: 1px solid #D8D2C7">
+<a href="#" style="display: flex; flex-direction: column; gap: 6px"><img src="assets/ohmbral-logo.svg" alt="OHMBRAL" style="height: 56px; width: auto; display: block"><span style="font-size: 10px; letter-spacing: .24em; font-weight: 500; color: #6B655D; white-space: nowrap; text-align: center; width: 272px">AUDIO · SYNTHESIS · EXPLORATION</span></a>
+<nav style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center" aria-label="Main">
+<a href="#instruments" class="lab" style="color: #1F1D1A">Instruments</a>
+<a href="#listen" class="lab" style="color: #1F1D1A">Listen</a>
+<a href="#download" class="lab" style="color: #1F1D1A">Download</a>
+<a href="#about" class="lab" style="color: #1F1D1A">About</a>
+<a href="#news" class="btn" style="min-height: 44px; border: 1px solid #1F1D1A; color: #1F1D1A">Newsletter</a>
+</nav>
+</header>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 88px 40px 72px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 6 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div class="lab">Instrument 01 · Analogue mono</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px"><img src="assets/thermyonik-mark.svg" alt="" style="height: 64px; width: auto; display: block; margin-left: -4px"><h1 style="margin: 0; font-size: clamp(32px, 8.6vw, 56px); line-height: 1; letter-spacing: .14em; font-weight: 500">THERMYONIK</h1></div>
+<p style="margin: 0; font-size: 20px; line-height: 1.5; color: #3A3632; max-width: 30ch">A warm, three-oscillator mono synthesizer in the spirit of the 1970s classics. Fat basses, singing leads, slow drones.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
+<a href="#download" class="btn" style="background: #B5532E; color: #FFFFFF">Get it · Pay what you want</a>
+<a href="#listen" class="btn" style="border: 1px solid #1F1D1A; color: #1F1D1A">Listen</a>
+</div>
+<div style="font-size: 14px; color: #6B655D">Windows and Mac (beta) · VST3, AU and standalone</div>
+</div>
+<div style="flex: 6 1 420px; min-width: 0; display: flex; justify-content: center">
+<img src="assets/thermyonik-panel.jpg" width="1720" height="1500" alt="The THERMYONIK synthesizer panel in Terracotta" style="width: 100%; max-width: 620px; height: auto; display: block; border: 3px solid #1F1D1A; box-sizing: border-box">
+</div>
+</section>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 0 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); border-top: 1px solid #1F1D1A; border-bottom: 1px solid #D8D2C7">
+<div style="padding: 28px 24px 28px 0; display: flex; flex-direction: column; gap: 8px"><div style="font-size: 40px; font-weight: 500">3</div><div class="lab">Oscillators</div></div>
+<div style="padding: 28px 24px; border-left: 1px solid #D8D2C7; display: flex; flex-direction: column; gap: 8px"><div style="font-size: 40px; font-weight: 500">24 dB</div><div class="lab">Ladder filter</div></div>
+<div style="padding: 28px 24px; border-left: 1px solid #D8D2C7; display: flex; flex-direction: column; gap: 8px"><div style="font-size: 40px; font-weight: 500">60</div><div class="lab">Presets</div></div>
+<div style="padding: 28px 24px; border-left: 1px solid #D8D2C7; display: flex; flex-direction: column; gap: 8px"><div style="font-size: 40px; font-weight: 500">VST3 · AU</div><div class="lab">Plug-ins and standalone</div></div>
+</div>
+</section>
+
+<section id="instruments" style="max-width: 1280px; margin: 0 auto; padding: 120px 40px 0; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 16px"><h2 style="margin: 0; font-size: 32px; font-weight: 500; letter-spacing: .06em">Instruments</h2><div class="lab">Catalogue</div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px">
+
+<article style="display: flex; flex-direction: column; gap: 16px">
+<div style="aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; padding: 24px">
+<img src="assets/thermyonik-panel-small.jpg" width="860" height="750" loading="lazy" alt="THERMYONIK panel" style="width: 100%; height: auto; display: block; border: 2px solid #1F1D1A; box-sizing: border-box">
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center"><div style="display: flex; align-items: center; gap: 10px"><img src="assets/thermyonik-mark.svg" alt="" style="height: 34px; width: auto; display: block; margin-left: -2px"><h3 style="margin: 0; font-size: 18px; letter-spacing: .2em; font-weight: 600">THERMYONIK</h3></div><span class="dot"></span></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3A3632">Analogue-style mono synth. Pay what you want.</p>
+<a href="#download" class="lab" style="color: #A8502B">Download →</a>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 16px">
+<div style="aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; padding: 24px">
+<div style="width: 100%; aspect-ratio: 598 / 521; border: 2px solid #1F1D1A; box-sizing: border-box; display: flex; align-items: center; justify-content: center">
+<svg width="180" height="180" viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="62" fill="#1F1D1A"/><line x1="90" y1="90" x2="90" y2="38" stroke="#F2EFE8" stroke-width="4" stroke-linecap="round"/><circle cx="90" cy="90" r="80" fill="none" stroke="#B5532E" stroke-width="2" stroke-dasharray="2 10"/></svg>
+</div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline"><h3 style="margin: 0; font-size: 18px; letter-spacing: .2em; font-weight: 600">THERMYONIK 2</h3><span class="lab">In development</span></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3A3632">Polyphony, effects, sequencer and a larger panel.</p>
+<a href="#news" class="lab" style="color: #A8502B">Get notified →</a>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 16px">
+<div style="aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; padding: 24px">
+<div style="width: 100%; aspect-ratio: 598 / 521; border: 2px solid #1F1D1A; box-sizing: border-box; display: flex; align-items: center; justify-content: center">
+<div aria-hidden="true" style="width: 100%; height: 100%; background: #F2C14E; display: flex; align-items: center; justify-content: center"><svg width="45%" viewBox="0 0 160 160" aria-hidden="true" stroke="#1F1D1A" stroke-width="3" style="display: block; height: auto"><line x1="55.6" y1="3.8" x2="78.0" y2="3.8"/><line x1="82.0" y1="3.8" x2="104.4" y2="3.8"/><line x1="38.8" y1="11.4" x2="78.0" y2="11.4"/><line x1="82.0" y1="11.4" x2="121.2" y2="11.4"/><line x1="28.2" y1="19.0" x2="78.0" y2="19.0"/><line x1="82.0" y1="19.0" x2="131.8" y2="19.0"/><line x1="20.4" y1="26.7" x2="78.0" y2="26.7"/><line x1="82.0" y1="26.7" x2="139.6" y2="26.7"/><line x1="14.3" y1="34.3" x2="78.0" y2="34.3"/><line x1="82.0" y1="34.3" x2="145.7" y2="34.3"/><line x1="9.7" y1="41.9" x2="78.0" y2="41.9"/><line x1="82.0" y1="41.9" x2="150.3" y2="41.9"/><line x1="6.0" y1="49.5" x2="78.0" y2="49.5"/><line x1="82.0" y1="49.5" x2="154.0" y2="49.5"/><line x1="3.3" y1="57.1" x2="78.0" y2="57.1"/><line x1="82.0" y1="57.1" x2="156.7" y2="57.1"/><line x1="1.5" y1="64.8" x2="78.0" y2="64.8"/><line x1="82.0" y1="64.8" x2="158.5" y2="64.8"/><line x1="0.4" y1="72.4" x2="78.0" y2="72.4"/><line x1="82.0" y1="72.4" x2="159.6" y2="72.4"/><line x1="0.0" y1="80.0" x2="78.0" y2="80.0"/><line x1="82.0" y1="80.0" x2="160.0" y2="80.0"/><line x1="0.4" y1="87.6" x2="78.0" y2="87.6"/><line x1="82.0" y1="87.6" x2="159.6" y2="87.6"/><line x1="1.5" y1="95.2" x2="78.0" y2="95.2"/><line x1="82.0" y1="95.2" x2="158.5" y2="95.2"/><line x1="3.3" y1="102.9" x2="78.0" y2="102.9"/><line x1="82.0" y1="102.9" x2="156.7" y2="102.9"/><line x1="6.0" y1="110.5" x2="78.0" y2="110.5"/><line x1="82.0" y1="110.5" x2="154.0" y2="110.5"/><line x1="9.7" y1="118.1" x2="78.0" y2="118.1"/><line x1="82.0" y1="118.1" x2="150.3" y2="118.1"/><line x1="14.3" y1="125.7" x2="78.0" y2="125.7"/><line x1="82.0" y1="125.7" x2="145.7" y2="125.7"/><line x1="20.4" y1="133.3" x2="78.0" y2="133.3"/><line x1="82.0" y1="133.3" x2="139.6" y2="133.3"/><line x1="28.2" y1="141.0" x2="78.0" y2="141.0"/><line x1="82.0" y1="141.0" x2="131.8" y2="141.0"/><line x1="38.8" y1="148.6" x2="78.0" y2="148.6"/><line x1="82.0" y1="148.6" x2="121.2" y2="148.6"/><line x1="55.6" y1="156.2" x2="78.0" y2="156.2"/><line x1="82.0" y1="156.2" x2="104.4" y2="156.2"/></svg></div>
+</div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline"><h3 style="margin: 0; font-size: 18px; letter-spacing: .2em; font-weight: 600">DRONECRAFT</h3><span class="lab">In development</span></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3A3632">An instrument made only for long, slowly moving sounds.</p>
+<a href="#news" class="lab" style="color: #A8502B">Get notified →</a>
+</article>
+</div>
+</section>
+
+<section id="listen" style="max-width: 1280px; margin: 0 auto; padding: 120px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 4 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 32px; font-weight: 500; letter-spacing: .06em">Listen</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A3632">Every sound straight from THERMYONIK, no effects added.</p>
+</div>
+<div style="flex: 8 1 480px; min-width: 0; border-top: 1px solid #1F1D1A">
+<div style="display: flex; align-items: center; gap: 20px; padding: 20px 0; border-bottom: 1px solid #D8D2C7">
+<button id="play1" aria-label="Play Drones and electronic pop" style="width: 48px; height: 48px; border-radius: 50%; border: 1px solid #1F1D1A; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 L13 8 L1 15 Z" fill="#1F1D1A"/></svg></button>
+<div style="flex: 1"><div style="font-size: 17px; font-weight: 500">Drones and electronic pop</div><div class="lab" style="padding-top: 4px">18 presets</div></div><div style="font-size: 14px; color: #6B655D">2:09</div>
+</div>
+</div>
+</section>
+
+<section id="download" style="max-width: 1280px; margin: 0 auto; padding: 120px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 4 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 32px; font-weight: 500; letter-spacing: .06em">Download</h2>
+<div class="lab">THERMYONIK 1.0.0</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A3632">Pay what you want, from nothing up. Free is fine; anything you add helps us build the next instruments.</p>
+<div><span class="btn" role="link" aria-disabled="true" style="background: #D8D2C7; color: #3A3632; cursor: default">Coming soon</span></div>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #6B655D">Windows 10 or 11, 64-bit.<br>macOS 11 or later, Apple Silicon and Intel.</p>
+</div>
+<div style="flex: 8 1 480px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; border-top: 1px solid #1F1D1A; padding-top: 28px">
+<div style="display: flex; flex-direction: column; gap: 16px; min-width: 0">
+<h3 style="margin: 0; font-size: 18px; letter-spacing: .2em; font-weight: 600">WINDOWS</h3>
+<ol class="steps">
+<li>Unzip <b>THERMYONIK-1.0.0-windows.zip</b> and double-click <b>THERMYONIK.exe</b>. Windows may say it doesn’t recognise the app (it isn’t signed yet): click <b>More info</b>, then <b>Run anyway</b>. Windows only asks once.</li>
+<li>For music programs, copy the whole <b>THERMYONIK.vst3</b> folder into <code>C:\<wbr>Program&nbsp;Files\<wbr>Common&nbsp;Files\<wbr>VST3</code> (Windows asks for permission: allow it).</li>
+</ol>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px; min-width: 0">
+<h3 style="margin: 0; font-size: 18px; letter-spacing: .2em; font-weight: 600">MAC <span class="lab" style="letter-spacing: .18em">Beta</span></h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #1F1D1A; padding: 12px 16px; border: 1px solid #D8D2C7">Mac version is in beta. If something doesn’t work, tell us at <a href="mailto:hello@ohmbral.net" style="text-decoration: underline">hello@ohmbral.net</a>.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3A3632">One installer, <b style="color: #1F1D1A; font-weight: 600">THERMYONIK-1.0.0-mac.pkg</b>, puts the app in Applications and both plug-ins (VST3 and AU) where music programs look for them. It isn’t notarised by Apple yet, so the first time:</p>
+<ol class="steps">
+<li>Double-click the installer. When macOS says it can’t be opened, click <b>Done</b> (or <b>OK</b>).</li>
+<li>Open <b>System Settings</b> → <b>Privacy &amp; Security</b>, scroll down to <b>Security</b> and click <b>Open Anyway</b> next to the THERMYONIK installer.</li>
+<li>Confirm with your password or Touch ID, click <b>Open Anyway</b> again, then <b>Continue</b> and <b>Install</b>.</li>
+</ol>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #6B655D">On macOS 14 (Sonoma) and earlier: right-click the installer, choose Open, then Open again.</p>
+</div>
+</div>
+</section>
+
+<section id="about" style="max-width: 1280px; margin: 0 auto; padding: 120px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<h2 style="flex: 4 1 260px; min-width: 0; margin: 0; font-size: 32px; font-weight: 500; letter-spacing: .06em">About</h2>
+<div style="flex: 8 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 26px; line-height: 1.4; font-weight: 400; color: #1F1D1A">We explore new sonic horizons and build the instruments to reach them: virtual synthesizers inspired by the past, shaped by the present and made for the sounds of tomorrow.</p>
+<p style="margin: 0; font-size: 26px; line-height: 1.4; font-weight: 400; color: #1F1D1A">We’re a small independent studio driven by curiosity and a passion for sound. Every instrument is thoughtfully designed and built with dedication, care and attention to detail.</p>
+</div>
+</section>
+
+<section id="news" style="max-width: 1280px; margin: 0 auto; padding: 120px 40px">
+<div style="border-top: 1px solid #1F1D1A; border-bottom: 1px solid #D8D2C7; padding: 56px 0; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 460px"><h2 style="margin: 0; font-size: 28px; font-weight: 500">Get our new instruments, first.</h2><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3A3632">Subscribe to our newsletter. When something new is ready, you’ll be the first to know. Supporters get a discount on THERMYONIK 2.</p></div>
+<a class="btn" href="mailto:hello@ohmbral.net?subject=Subscribe%20to%20the%20OHMBRAL%20newsletter&amp;body=Please%20add%20me%20to%20the%20newsletter." style="background: #1F1D1A; color: #F2EFE8">Subscribe by email</a>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #D8D2C7">
+<div style="max-width: 1280px; margin: 0 auto; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center">
+<img src="assets/ohmbral-logo.svg" alt="OHMBRAL" style="height: 30px; width: auto; display: block">
+<a href="mailto:hello@ohmbral.net" style="font-size: 14px">hello@ohmbral.net</a>
+<div style="font-size: 13px; color: #6B655D">© 2026 OHMBRAL · Fonts: Inter and Manrope (<a href="assets/fonts/OFL-Inter.txt" style="color: #6B655D; text-decoration: underline">SIL OFL</a>)</div>
+</div>
+</footer>
+</div>
+<audio id="demo1" src="assets/thermyonik-drones-and-pop.mp3" preload="none"></audio>
+<script>
+(function () {
+  var b = document.getElementById('play1'), a = document.getElementById('demo1');
+  if (!b || !a) return;
+  var play = b.innerHTML, pause = '<svg width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><rect x="1" y="1" width="4" height="14" fill="#1F1D1A"/><rect x="9" y="1" width="4" height="14" fill="#1F1D1A"/></svg>';
+  b.addEventListener('click', function () { if (a.paused) a.play(); else a.pause(); });
+  a.addEventListener('play', function () { b.innerHTML = pause; b.setAttribute('aria-label', 'Pause Drones and electronic pop'); });
+  a.addEventListener('pause', function () { b.innerHTML = play; b.setAttribute('aria-label', 'Play Drones and electronic pop'); });
+  a.addEventListener('ended', function () { b.innerHTML = play; });
+})();
+</script>
+</body>
+</html>
